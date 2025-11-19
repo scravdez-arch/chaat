@@ -1,0 +1,16 @@
+{
+  "name": "goodstack-api",
+  "version": "1.0.0",
+  "description": "A simple proxy API for Goodstack search, deployable on Render.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "dotenv": "^16.3.1"
+  }
+}
+
